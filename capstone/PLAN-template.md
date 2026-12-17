@@ -8,6 +8,22 @@ Brief: <MeetingNotes, ResumeCheck, ShopHelp, or "own idea">
 
 <The product in two sentences: what it does, and for whom.>
 
+## Own idea check
+
+<Only for your own idea. With a kit brief, delete this heading and its list. For each of the 11 rules in `capstone/README.md` of the course kit, write one sentence that shows how your idea meets it.>
+
+1. Who it is for: 
+2. The kinds of user: 
+3. The hard rule: 
+4. 6 Must at most: 
+5. The size (screens, features or zones): 
+6. The hours: 
+7. Only taught tools: 
+8. Free, no card: 
+9. Made-up data: 
+10. Not a copy: 
+11. The approval: 
+
 ## User and job
 
 When <situation>, <user> wants to <job>, so that <outcome>.
