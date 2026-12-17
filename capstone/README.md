@@ -24,17 +24,25 @@ uv run make_meetings.py --student <your student id> --out ~/<your course reposit
 
 Each generator also takes `--help` and `--self-test`.
 
-### Rules for your own idea
+### Your own idea: the 11 rules
 
-You may pitch your own idea instead. Your mentor approves it on day 1 of week 8. It must:
+You may build your own idea instead of a brief, if it keeps **all** of these rules:
 
-- **Use only synthetic or public data.** Never real people's messages, resumes, health or money data, and never your own personal data: the free tier may show prompts to Google's reviewers.
-- **Have one hard rule** that code, not only the prompt, can enforce, and that a wrong answer would break (for example "never gives a medical dose", "only cites the policy it quotes").
-- **Have a user and a cost of a wrong answer** you can describe in a sentence each.
-- **Fit two weeks:** at most two model features (for example one labelling call and one retrieval-backed answer), using only tools the course taught: the Gemini API, Pydantic, Chroma, FastAPI, tool calling, MCP, Docker Compose.
-- **Be measurable:** you can write 25 to 40 test cases with expected outputs by hand.
+1. **You can say who it is for**, and what a wrong answer costs them, in a sentence each.
+2. **It has 1 or 2 kinds of user.**
+3. **It has one hard rule that code can enforce**, not only the prompt, **and a test case can try to break** (for example "never gives a medical dose", "only cites the policy it quotes").
+4. **At most 6 must-have stories.**
+5. **At most two model features** (for example one labelling call and one answer from retrieved text).
+6. **About 10 hours** for tasks 05 to 08. You must also be able to write its 25 to 40 test cases, with expected outputs, by hand.
+7. **Only the tools this course taught:** the Gemini API, Pydantic, Chroma, FastAPI, tool calling, MCP, Docker Compose.
+8. **Free tools only.** The free tier is the limit: no paid service, and nothing that asks for a payment card.
+9. **Made-up data, or public data with no people in it.** Never real people's messages, resumes, health or money data, and never your own personal data: the free tier may show prompts to Google's reviewers.
+10. **Your own idea.** Not a copy of a course project (TicketSort, DocAnswer, TaskPilot) or of a tutorial.
+11. **Your mentor approves it in writing before task 05.**
 
-If your idea needs more than that, cut it with your mentor until it fits.
+In `PLAN.md`, write `Brief: own idea` and fill in `## Own idea check`: the numbers 1 to 11, each with one sentence that shows how your idea meets the rule. Then show your mentor. They approve it with you, and you write `Approved by: <name>, <date>` under the title.
+
+**No approval by the end of day 1? Take a kit brief.** The briefs are already the right size, and you can still make one yours with your own users and stories.
 
 ## Step 2: the plan
 
